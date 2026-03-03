@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Khamis AI – Intelligence Reimagined for the Future. Explore AI-powered solutions including smart chat, data analysis, predictive modeling, and automation tools.">
+    <title>Khamis AI – Intelligence Reimagined for the Future</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- ============ LOADER ============ -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-ring"></div>
+            <div class="loader-ring"></div>
+            <div class="loader-ring"></div>
+            <span class="loader-text">KHAMIS AI</span>
+        </div>
+    </div>
+
+    <!-- ============ PARTICLES CANVAS ============ -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- ============ NAVIGATION ============ -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <i class="fa-solid fa-brain"></i>
+                <span>Khamis AI</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About AI</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#demo" class="nav-link">AI Demo</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark/light mode">
+                    <i class="fa-solid fa-sun"></i>
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============ HERO / HOME SECTION ============ -->
+    <section id="home" class="section hero-section">
+        <div class="hero-glow"></div>
+        <div class="container hero-container">
+            <div class="hero-badge fade-in">
+                <i class="fa-solid fa-sparkles"></i>
+                <span>Next-Generation AI Platform</span>
+            </div>
+            <h1 class="hero-title fade-in">
+                <span class="hero-line">Intelligence</span>
+                <span class="hero-line gradient-text">Reimagined</span>
+                <span class="hero-line">for the Future.</span>
+            </h1>
+            <p class="hero-description fade-in">
+                Khamis AI harnesses the power of cutting-edge artificial intelligence to transform your ideas into reality.
+                Experience smart automation, deep analytics, and conversational AI — all in one platform.
+            </p>
+            <div class="hero-buttons fade-in">
+                <a href="#demo" class="btn btn-primary glow-btn">
+                    <i class="fa-solid fa-robot"></i>
+                    Try AI Demo
+                </a>
+                <a href="#about" class="btn btn-outline">
+                    <i class="fa-solid fa-circle-info"></i>
+                    Learn More
+                </a>
+            </div>
+            <div class="hero-stats fade-in">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="99.7">0</span><span class="stat-suffix">%</span>
+                    <span class="stat-label">Accuracy</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="50">0</span><span class="stat-suffix">M+</span>
+                    <span class="stat-label">Data Points</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="200">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Enterprises</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ ABOUT AI SECTION ============ -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">Discover</span>
+                <h2 class="section-title">What is <span class="gradient-text">Artificial Intelligence</span>?</h2>
+                <p class="section-subtitle">AI is the science of creating machines that can think, learn, and act intelligently — transforming industries worldwide.</p>
+            </div>
+
+            <div class="about-grid">
+                <!-- Machine Learning Card -->
+                <div class="about-card fade-in" id="about-ml">
+                    <div class="about-card-icon">
+                        <i class="fa-solid fa-diagram-project"></i>
+                    </div>
+                    <h3>Machine Learning</h3>
+                    <p>Algorithms that learn patterns from data to make predictions and decisions without being explicitly programmed for each scenario.</p>
+                    <div class="about-card-bar">
+                        <div class="bar-fill" data-width="92"></div>
+                    </div>
+                    <span class="about-card-metric">92% Efficiency</span>
+                </div>
+
+                <!-- Deep Learning Card -->
+                <div class="about-card fade-in" id="about-dl">
+                    <div class="about-card-icon">
+                        <i class="fa-solid fa-network-wired"></i>
+                    </div>
+                    <h3>Deep Learning</h3>
+                    <p>Neural networks inspired by the human brain that process vast amounts of data for image recognition, language understanding, and more.</p>
+                    <div class="about-card-bar">
+                        <div class="bar-fill" data-width="88"></div>
+                    </div>
+                    <span class="about-card-metric">88% Accuracy</span>
+                </div>
+
+                <!-- Automation Card -->
+                <div class="about-card fade-in" id="about-auto">
+                    <div class="about-card-icon">
+                        <i class="fa-solid fa-gears"></i>
+                    </div>
+                    <h3>Automation</h3>
+                    <p>Intelligent systems that handle repetitive tasks, streamline workflows, and free up human potential for creative and strategic work.</p>
+                    <div class="about-card-bar">
+                        <div class="bar-fill" data-width="95"></div>
+                    </div>
+                    <span class="about-card-metric">95% Time Saved</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FEATURES SECTION ============ -->
+    <section id="features" class="section features-section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">Capabilities</span>
+                <h2 class="section-title">Powerful <span class="gradient-text">AI Features</span></h2>
+                <p class="section-subtitle">Explore our suite of intelligent tools designed to supercharge your workflow.</p>
+            </div>
+
+            <div class="features-grid">
+                <!-- Feature 1 -->
+                <div class="feature-card fade-in" id="feature-chat">
+                    <div class="feature-icon-wrapper">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-comments"></i>
+                        </div>
+                        <div class="feature-glow"></div>
+                    </div>
+                    <h3>Smart Chat Assistant</h3>
+                    <p>Engage in natural conversations with our AI-powered assistant. Get instant, accurate, and context-aware responses 24/7.</p>
+                    <a href="#demo" class="feature-link">Try it <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="feature-card fade-in" id="feature-analysis">
+                    <div class="feature-icon-wrapper">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-chart-mixed"></i>
+                        </div>
+                        <div class="feature-glow"></div>
+                    </div>
+                    <h3>Data Analysis</h3>
+                    <p>Transform raw data into actionable insights. Our AI identifies trends, anomalies, and opportunities hidden in your datasets.</p>
+                    <a href="#contact" class="feature-link">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="feature-card fade-in" id="feature-predict">
+                    <div class="feature-icon-wrapper">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-crystal-ball"></i>
+                        </div>
+                        <div class="feature-glow"></div>
+                    </div>
+                    <h3>Predictive Modeling</h3>
+                    <p>Forecast future trends with advanced machine learning models. Make data-driven decisions with confidence and precision.</p>
+                    <a href="#contact" class="feature-link">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="feature-card fade-in" id="feature-automation">
+                    <div class="feature-icon-wrapper">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </div>
+                        <div class="feature-glow"></div>
+                    </div>
+                    <h3>Automation Tools</h3>
+                    <p>Automate repetitive tasks and complex workflows. Let AI handle the routine so you can focus on innovation and growth.</p>
+                    <a href="#contact" class="feature-link">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ AI DEMO SECTION ============ -->
+    <section id="demo" class="section demo-section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">Interactive</span>
+                <h2 class="section-title">Try the <span class="gradient-text">AI Demo</span></h2>
+                <p class="section-subtitle">Chat with our AI assistant and experience intelligent responses in real time.</p>
+            </div>
+
+            <div class="chatbot-container fade-in" id="chatbot-container">
+                <div class="chatbot-header">
+                    <div class="chatbot-avatar">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+                    <div class="chatbot-info">
+                        <h4>Khamis AI Assistant</h4>
+                        <span class="chatbot-status"><span class="status-dot"></span> Online</span>
+                    </div>
+                    <button class="chatbot-clear" id="clearChat" title="Clear chat">
+                        <i class="fa-solid fa-rotate-right"></i>
+                    </button>
+                </div>
+
+                <div class="chatbot-messages" id="chatMessages">
+                    <!-- Welcome message will be inserted by JS -->
+                </div>
+
+                <div class="chatbot-suggestions" id="chatSuggestions">
+                    <button class="suggestion-chip" data-msg="What is Khamis AI?">What is Khamis AI?</button>
+                    <button class="suggestion-chip" data-msg="What can you do?">What can you do?</button>
+                    <button class="suggestion-chip" data-msg="Tell me about machine learning">Machine Learning</button>
+                    <button class="suggestion-chip" data-msg="How does AI work?">How does AI work?</button>
+                </div>
+
+                <form class="chatbot-input" id="chatForm">
+                    <input type="text" id="chatInput" placeholder="Type your message..." autocomplete="off">
+                    <button type="submit" id="chatSendBtn">
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CONTACT SECTION ============ -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">Reach Out</span>
+                <h2 class="section-title">Get in <span class="gradient-text">Touch</span></h2>
+                <p class="section-subtitle">Have questions or want to collaborate? We'd love to hear from you.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info fade-in">
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>hello@khamis-ai.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <h4>Headquarters</h4>
+                            <p>Dubai, United Arab Emirates</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+971 50 000 0000</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form fade-in" id="contactForm">
+                    <div class="form-group">
+                        <label for="contactName">Full Name</label>
+                        <input type="text" id="contactName" name="name" placeholder="Your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactEmail">Email Address</label>
+                        <input type="email" id="contactEmail" name="email" placeholder="you@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactMessage">Message</label>
+                        <textarea id="contactMessage" name="message" rows="5" placeholder="How can we help you?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary glow-btn btn-full">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer id="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#home" class="nav-logo">
+                    <i class="fa-solid fa-brain"></i>
+                    <span>Khamis AI</span>
+                </a>
+                <p>Intelligence Reimagined for the Future.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About AI</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#demo">AI Demo</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Khamis AI. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
